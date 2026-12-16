@@ -10,6 +10,7 @@ export interface NuiProgressBarViewState {
   height: string;
   nuiType: NuiType;
   progressBarClass: string;
+  ariaLabel: string;
 }
 
 export function getProgressBarClass(progressBarClass: string): string {
@@ -69,6 +70,7 @@ export function renderProgressBar(
       aria-valuemax="100"
       aria-valuenow=${!isIndeterminate ? value : nothing}
       aria-busy=${isIndeterminate ? 'true' : nothing}
+      aria-label=${state.ariaLabel || nothing}
     >
       <div class="nui-progress-bar-value" style=${valueStyle}></div>
       ${

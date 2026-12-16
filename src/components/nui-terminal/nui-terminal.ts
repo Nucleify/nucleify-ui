@@ -23,6 +23,8 @@ export class NuiTerminal extends LitElement implements TerminalProps {
   @property({ type: String }) prompt = 'guest@nucleify:~$ ';
   @property({ type: Boolean }) unstyled = false;
   @nuiTypeProperty nuiType: NuiType = '';
+  @property({ type: String, attribute: 'input-aria-label' }) inputAriaLabel =
+    'Terminal command input';
 
   @state() history: TerminalHistoryItem[] = [];
 
@@ -125,6 +127,7 @@ export class NuiTerminal extends LitElement implements TerminalProps {
       prompt: this.prompt,
       unstyled: this.unstyled,
       nuiType: this.nuiType,
+      inputAriaLabel: this.inputAriaLabel,
       history: this.history,
     };
 

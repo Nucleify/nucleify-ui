@@ -56,6 +56,7 @@ export class NuiButton extends LitElement implements NuiButtonViewState {
   @property({ type: String }) src = '';
   @property({ type: String, attribute: 'button-class' }) buttonClass = '';
   @property({ type: String, attribute: 'button-style' }) buttonStyle = '';
+  @property({ type: String, attribute: 'aria-label' }) ariaLabel = '';
 
   protected createRenderRoot() {
     const root = super.createRenderRoot();

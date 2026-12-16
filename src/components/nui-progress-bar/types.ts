@@ -11,4 +11,5 @@ export interface ProgressBarProps {
   unstyled?: boolean;
   nuiType?: NuiType;
   progressBarClass?: string;
+  ariaLabel?: string;
 }

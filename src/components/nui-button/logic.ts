@@ -42,6 +42,7 @@ export interface NuiButtonViewState {
   src: string;
   buttonClass: string;
   buttonStyle: string;
+  ariaLabel: string;
 }
 
 export function resolveSeverity(
@@ -196,6 +197,7 @@ export function renderButton(state: NuiButtonViewState): TemplateResult {
       ?loading=${state.loading || nothing}
       ?disabled=${isDisabled || nothing}
       aria-busy=${state.loading ? 'true' : nothing}
+      aria-label=${state.ariaLabel || nothing}
     >
       ${state.loading ? renderLoadingIcon(state.loadingIcon, state.iconClass) : nothing}
       ${!state.loading ? renderMedia(state) : nothing}

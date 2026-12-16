@@ -54,6 +54,7 @@ export class NuiProgressBar
   @nuiTypeProperty nuiType: NuiType = '';
   @property({ type: String, attribute: 'progress-bar-class' })
   progressBarClass = '';
+  @property({ type: String, attribute: 'aria-label' }) ariaLabel = '';
 
   protected createRenderRoot() {
     const root = super.createRenderRoot();

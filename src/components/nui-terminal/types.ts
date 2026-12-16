@@ -11,6 +11,7 @@ export interface TerminalProps {
   prompt?: string;
   unstyled?: boolean;
   nuiType?: NuiType;
+  inputAriaLabel?: string;
 }
 
 export interface NuiTerminalViewState extends TerminalProps {

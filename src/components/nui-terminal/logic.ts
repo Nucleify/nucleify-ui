@@ -53,6 +53,7 @@ export function renderTerminal(
           autocorrect="off"
           autocapitalize="off"
           spellcheck="false"
+          aria-label=${state.inputAriaLabel || 'Terminal command input'}
           @keydown=${handlers.onKeyDown}
         />
       </div>
